@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns5:FORM15CA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Form="http://incometaxindiaefiling.gov.in/common" xmlns:FORM15CA="http://incometaxindiaefiling.gov.in/FORM15CA" xmlns:FORM15CB="http://incometaxindiaefiling.gov.in/FORM15CB" xmlns:ns5="http://incometaxindiaefiling.gov.in/FORM15CAB">
+  <Form:CreationInfo>
+    <Form:SWVersionNo>1</Form:SWVersionNo>
+    <Form:SWCreatedBy>ITD_JAVA_UTILITY</Form:SWCreatedBy>
+    <Form:XMLCreatedBy>ITD_JAVA_UTILITY</Form:XMLCreatedBy>
+    <Form:XMLCreationDate>2025-10-28</Form:XMLCreationDate>
+    <Form:IntermediaryCity>Delhi</Form:IntermediaryCity>
+  </Form:CreationInfo>
+  <Form:Form_Details>
+    <Form:FormName>FORM15CA</Form:FormName>
+    <Form:Description>FORM15CA</Form:Description>
+    <Form:AssessmentYear>2017</Form:AssessmentYear>
+    <Form:SchemaVer>Ver1.0</Form:SchemaVer>
+    <Form:FormVer>1.1</Form:FormVer>
+  </Form:Form_Details>
+  <ns5:PartType>PC</ns5:PartType>
+  <ns5:RemitterDetls>
+    <ns5:NameRemitter>MAHARASHTRA SEAMLESS LIMITED</ns5:NameRemitter>
+    <ns5:PAN>AAACM0511B</ns5:PAN>
+    <ns5:Tan>DELM08231G</ns5:Tan>
+    <ns5:RemitterAddrs>
+      <ns5:PremisesBuildingVillage>SECOND FLOOR</ns5:PremisesBuildingVillage>
+      <ns5:TownCityDistrict>DELHI</ns5:TownCityDistrict>
+      <ns5:FlatDoorBuilding>5</ns5:FlatDoorBuilding>
+      <ns5:AreaLocality>NEW DELHI</ns5:AreaLocality>
+      <ns5:Pincode>110005</ns5:Pincode>
+      <Form:State>09</Form:State>
+      <ns5:RoadStreet>PUSA ROAD</ns5:RoadStreet>
+      <ns5:Country>91</ns5:Country>
+    </ns5:RemitterAddrs>
+    <ns5:EmailRemitter>anandgarg@jindalpipe.com</ns5:EmailRemitter>
+    <ns5:PhoneRemitter>9999501127</ns5:PhoneRemitter>
+    <ns5:Status>1</ns5:Status>
+    <ns5:PrincPlcBusRemter>INDIA</ns5:PrincPlcBusRemter>
+    <ns5:DomesticFlg>1</ns5:DomesticFlg>
+  </ns5:RemitterDetls>
+  <ns5:RemitteeDetls>
+    <ns5:NameRemittee>ABU DHABI INVESTMENT AUTHORITY - XENON</ns5:NameRemittee>
+    <ns5:PanRemittee>AAACA4380N</ns5:PanRemittee>
+    <ns5:StatusRemittee>1</ns5:StatusRemittee>
+    <ns5:RemitteeAddrs>
+      <ns5:PremisesBuildingVillage>INDIA SUB CUSTODY</ns5:PremisesBuildingVillage>
+      <ns5:TownCityDistrict>Others</ns5:TownCityDistrict>
+      <ns5:FlatDoorBuilding>JP Morgan Chase Bank N.A,</ns5:FlatDoorBuilding>
+      <ns5:AreaLocality>KALINA, SANTACRUZ - EAST, MUMBAI</ns5:AreaLocality>
+      <ns5:ZipCode>111111</ns5:ZipCode>
+      <Form:State>Others</Form:State>
+      <ns5:RoadStreet>3rd Flr,JP MORGAN TOWER,OFF CST ROAD</ns5:RoadStreet>
+      <ns5:Country>9999</ns5:Country>
+    </ns5:RemitteeAddrs>
+    <ns5:PrincPlcBusRemtee>OTHERS</ns5:PrincPlcBusRemtee>
+  </ns5:RemitteeDetls>
+  <ns5:RemittanceDetls>
+    <ns5:NameBankCode>9051</ns5:NameBankCode>
+    <ns5:BranchName>GURGAON</ns5:BranchName>
+    <ns5:PropDateRem>2025-10-29</ns5:PropDateRem>
+    <ns5:NatureRemCategory>16.16</ns5:NatureRemCategory>
+    <ns5:BsrCode>1510053</ns5:BsrCode>
+    <ns5:CountryRemMadeSecb>91</ns5:CountryRemMadeSecb>
+    <ns5:CurrencySecbCode>70</ns5:CurrencySecbCode>
+    <ns5:AmtPayForgnRem>2031590</ns5:AmtPayForgnRem>
+    <ns5:AmtPayIndRem>2031590</ns5:AmtPayIndRem>
+    <ns5:TaxPayGrossSecb>N</ns5:TaxPayGrossSecb>
+    <ns5:RevPurCategory>RB-14.1</ns5:RevPurCategory>
+    <ns5:RevPurCode>RB-14.1-S1412</ns5:RevPurCode>
+  </ns5:RemittanceDetls>
+  <ns5:AcctntDetls>
+    <ns5:NameAcctnt>VAIBHAV GOEL</ns5:NameAcctnt>
+    <ns5:NameFirmAcctnt>R D V &amp; ASSOCIATES</ns5:NameFirmAcctnt>
+    <ns5:AcctntAddrs>
+      <ns5:PremisesBuildingVillage>B-08, NETAJI SUBHASH PLACE</ns5:PremisesBuildingVillage>
+      <ns5:TownCityDistrict>DELHI</ns5:TownCityDistrict>
+      <ns5:FlatDoorBuilding>709-710, GDITL TOWER</ns5:FlatDoorBuilding>
+      <ns5:AreaLocality>DELHI</ns5:AreaLocality>
+      <ns5:Pincode>110034</ns5:Pincode>
+      <Form:State>09</Form:State>
+      <ns5:RoadStreet>PITAMPURA</ns5:RoadStreet>
+      <ns5:Country>91</ns5:Country>
+    </ns5:AcctntAddrs>
+    <ns5:MembershipNumber>547918</ns5:MembershipNumber>
+    <ns5:CertDate>2025-10-27</ns5:CertDate>
+    <ns5:CertNumber>284986221271025</ns5:CertNumber>
+  </ns5:AcctntDetls>
+  <ns5:AoOrderDetls>
+    <ns5:OrderAoFlg>N</ns5:OrderAoFlg>
+  </ns5:AoOrderDetls>
+  <ns5:ItActDetails>
+    <ns5:SecRemCovered>115AD/195/196D</ns5:SecRemCovered>
+    <ns5:AmtIncChrgIt>2031590</ns5:AmtIncChrgIt>
+    <ns5:TaxLiablIt>422571</ns5:TaxLiablIt>
+    <ns5:BasisDeterTax>20.8</ns5:BasisDeterTax>
+  </ns5:ItActDetails>
+  <ns5:DTAADetails>
+    <ns5:TaxResidCert>N</ns5:TaxResidCert>
+    <ns5:RemForRoyFlg>N</ns5:RemForRoyFlg>
+    <ns5:RemAcctBusIncFlg>N</ns5:RemAcctBusIncFlg>
+    <ns5:RemOnCapGainFlg>N</ns5:RemOnCapGainFlg>
+    <ns5:OtherRemDtaa>N</ns5:OtherRemDtaa>
+    <ns5:TaxIndDtaaFlg>N</ns5:TaxIndDtaaFlg>
+    <ns5:RelArtDetlDDtaa>NA</ns5:RelArtDetlDDtaa>
+  </ns5:DTAADetails>
+  <ns5:TDSDetails>
+    <ns5:AmtPayForgnTds>422571</ns5:AmtPayForgnTds>
+    <ns5:AmtPayIndianTds>422571</ns5:AmtPayIndianTds>
+    <ns5:RateTdsSecbFlg>1</ns5:RateTdsSecbFlg>
+    <ns5:RateTdsSecB>20.8</ns5:RateTdsSecB>
+    <ns5:ActlAmtTdsForgn>1609019</ns5:ActlAmtTdsForgn>
+    <ns5:DednDateTds>2025-10-04</ns5:DednDateTds>
+  </ns5:TDSDetails>
+  <ns5:Declaration>
+    <ns5:LandlordName>S C GUPTA</ns5:LandlordName>
+    <ns5:StyledName>SANJIV GUPTA</ns5:StyledName>
+    <ns5:I_We>1</ns5:I_We>
+    <ns5:VerificationDate>2025-10-28</ns5:VerificationDate>
+    <ns5:VerDesignation>Authorised Signatory</ns5:VerDesignation>
+    <ns5:VerificationPlace>Delhi</ns5:VerificationPlace>
+  </ns5:Declaration>
+</ns5:FORM15CA>

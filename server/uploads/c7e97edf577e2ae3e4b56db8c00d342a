@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns5:FORM15CA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Form="http://incometaxindiaefiling.gov.in/common" xmlns:FORM15CA="http://incometaxindiaefiling.gov.in/FORM15CA" xmlns:FORM15CB="http://incometaxindiaefiling.gov.in/FORM15CB" xmlns:ns5="http://incometaxindiaefiling.gov.in/FORM15CAB">
+  <Form:CreationInfo>
+    <Form:SWVersionNo>1.0</Form:SWVersionNo>
+    <Form:SWCreatedBy>ITD_JAVA_UTILITY</Form:SWCreatedBy>
+    <Form:XMLCreatedBy>ITD_JAVA_UTILITY</Form:XMLCreatedBy>
+    <Form:XMLCreationDate>2025-10-24</Form:XMLCreationDate>
+    <Form:IntermediaryCity>Delhi</Form:IntermediaryCity>
+  </Form:CreationInfo>
+  <Form:Form_Details>
+    <Form:FormName>FORM15CA</Form:FormName>
+    <Form:Description>FORM15CA</Form:Description>
+    <Form:AssessmentYear>2017</Form:AssessmentYear>
+    <Form:SchemaVer>Ver1.0</Form:SchemaVer>
+    <Form:FormVer>1.1</Form:FormVer>
+  </Form:Form_Details>
+  <ns5:PartType>PC</ns5:PartType>
+  <ns5:RemitterDetls>
+    <ns5:NameRemitter>NATIONAL ALUMINIUM CO LTD</ns5:NameRemitter>
+    <ns5:PAN>AAACN7449M</ns5:PAN>
+    <ns5:Tan>BBNN00046E</ns5:Tan>
+    <ns5:RemitterAddrs>
+      <ns5:PremisesBuildingVillage>NALCO BHAWAN</ns5:PremisesBuildingVillage>
+      <ns5:TownCityDistrict>BHUBANESWAR</ns5:TownCityDistrict>
+      <ns5:FlatDoorBuilding>NALCO BHAWAN</ns5:FlatDoorBuilding>
+      <ns5:AreaLocality>NAYAPALLI</ns5:AreaLocality>
+      <ns5:Pincode>751013</ns5:Pincode>
+      <Form:State>24</Form:State>
+      <ns5:RoadStreet>P-1</ns5:RoadStreet>
+      <ns5:Country>91</ns5:Country>
+    </ns5:RemitterAddrs>
+    <ns5:EmailRemitter>purna.gummadi@nalcoindia.co.in</ns5:EmailRemitter>
+    <ns5:PhoneRemitter>7008987779</ns5:PhoneRemitter>
+    <ns5:Status>1</ns5:Status>
+    <ns5:PrincPlcBusRemter>INDIA</ns5:PrincPlcBusRemter>
+    <ns5:DomesticFlg>1</ns5:DomesticFlg>
+  </ns5:RemitterDetls>
+  <ns5:RemitteeDetls>
+    <ns5:NameRemittee>FUTURE FUND BOARD OF GUARDIANS MANAGED BY ROBECO HONG KONG LIMITED</ns5:NameRemittee>
+    <ns5:StatusRemittee>1</ns5:StatusRemittee>
+    <ns5:RemitteeAddrs>
+      <ns5:PremisesBuildingVillage>FIFC- 9TH FLOOR, G BLOCK</ns5:PremisesBuildingVillage>
+      <ns5:TownCityDistrict>BANDRA - EAST, MUMBAI</ns5:TownCityDistrict>
+      <ns5:FlatDoorBuilding>CITIBANK N.A. CUSTODY SERVICES</ns5:FlatDoorBuilding>
+      <ns5:AreaLocality>PLOT C-54 AND C-55, BKC</ns5:AreaLocality>
+      <ns5:ZipCode>400098</ns5:ZipCode>
+      <Form:State>Maharashtra</Form:State>
+      <ns5:RoadStreet>PLOT C-54 AND C-55, BKC</ns5:RoadStreet>
+      <ns5:Country>91</ns5:Country>
+    </ns5:RemitteeAddrs>
+    <ns5:PrincPlcBusRemtee>INDIA</ns5:PrincPlcBusRemtee>
+  </ns5:RemitteeDetls>
+  <ns5:RemittanceDetls>
+    <ns5:CountryRemMadeSecb>91</ns5:CountryRemMadeSecb>
+    <ns5:CurrencySecbCode>70</ns5:CurrencySecbCode>
+    <ns5:AmtPayForgnRem>6117922.5</ns5:AmtPayForgnRem>
+    <ns5:AmtPayIndRem>6117922.5</ns5:AmtPayIndRem>
+    <ns5:NameBankCode>9099</ns5:NameBankCode>
+    <ns5:BranchName>BHUBANESWAR</ns5:BranchName>
+    <ns5:BsrCode>0000273</ns5:BsrCode>
+    <ns5:PropDateRem>2025-10-24</ns5:PropDateRem>
+    <ns5:NatureRemCategory>16.16</ns5:NatureRemCategory>
+    <ns5:RevPurCategory>RB-14.1</ns5:RevPurCategory>
+    <ns5:RevPurCode>RB-14.1-S1412</ns5:RevPurCode>
+    <ns5:TaxPayGrossSecb>N</ns5:TaxPayGrossSecb>
+  </ns5:RemittanceDetls>
+  <ns5:AcctntDetls>
+    <ns5:NameAcctnt>VAIBHAV MANDHANA</ns5:NameAcctnt>
+    <ns5:NameFirmAcctnt>V MANDHANA &amp; ASSOCIATE</ns5:NameFirmAcctnt>
+    <ns5:AcctntAddrs>
+      <ns5:PremisesBuildingVillage>N.S PHADKE MARG</ns5:PremisesBuildingVillage>
+      <ns5:TownCityDistrict>MUMBAI</ns5:TownCityDistrict>
+      <ns5:FlatDoorBuilding>7TH FLOOR, HUBTOWN SOLARIS,</ns5:FlatDoorBuilding>
+      <ns5:AreaLocality>NR. EAST WEST FLYOVER,</ns5:AreaLocality>
+      <ns5:Pincode>400069</ns5:Pincode>
+      <Form:State>19</Form:State>
+      <ns5:RoadStreet>ANDHERI EAST,</ns5:RoadStreet>
+      <ns5:Country>91</ns5:Country>
+    </ns5:AcctntAddrs>
+    <ns5:MembershipNumber>142514</ns5:MembershipNumber>
+    <ns5:CertDate>2025-10-23</ns5:CertDate>
+    <ns5:CertNumber>232750041231025</ns5:CertNumber>
+  </ns5:AcctntDetls>
+  <ns5:AoOrderDetls>
+    <ns5:OrderAoFlg>N</ns5:OrderAoFlg>
+  </ns5:AoOrderDetls>
+  <ns5:ItActDetails>
+    <ns5:SecRemCovered>196D</ns5:SecRemCovered>
+    <ns5:AmtIncChrgIt>6117922.5</ns5:AmtIncChrgIt>
+    <ns5:TaxLiablIt>1399780.67</ns5:TaxLiablIt>
+    <ns5:BasisDeterTax>DIVIDEND</ns5:BasisDeterTax>
+  </ns5:ItActDetails>
+  <ns5:DTAADetails>
+    <ns5:TaxResidCert>Y</ns5:TaxResidCert>
+    <ns5:RelevantDtaa>INDIA - AUSTRALIA</ns5:RelevantDtaa>
+    <ns5:RelevantArtDtaa>ARTICLE 10</ns5:RelevantArtDtaa>
+    <ns5:TaxIncDtaa>6117922.5</ns5:TaxIncDtaa>
+    <ns5:TaxLiablDtaa>917689</ns5:TaxLiablDtaa>
+    <ns5:RemForRoyFlg>Y</ns5:RemForRoyFlg>
+    <ns5:RemAcctBusIncFlg>N</ns5:RemAcctBusIncFlg>
+    <ns5:RemOnCapGainFlg>N</ns5:RemOnCapGainFlg>
+    <ns5:OtherRemDtaa>N</ns5:OtherRemDtaa>
+    <ns5:TaxIndDtaaFlg>N</ns5:TaxIndDtaaFlg>
+    <ns5:RelArtDetlDDtaa>TAX RATE AS PER DTAA</ns5:RelArtDetlDDtaa>
+    <ns5:ArtDtaa>ARTICLE 10</ns5:ArtDtaa>
+    <ns5:RateTdsADtaa>15</ns5:RateTdsADtaa>
+  </ns5:DTAADetails>
+  <ns5:TDSDetails>
+    <ns5:AmtPayForgnTds>917689</ns5:AmtPayForgnTds>
+    <ns5:AmtPayIndianTds>917689</ns5:AmtPayIndianTds>
+    <ns5:RateTdsSecbFlg>1</ns5:RateTdsSecbFlg>
+    <ns5:RateTdsSecB>15</ns5:RateTdsSecB>
+    <ns5:ActlAmtTdsForgn>5200233.5</ns5:ActlAmtTdsForgn>
+    <ns5:DednDateTds>2025-10-14</ns5:DednDateTds>
+  </ns5:TDSDetails>
+  <ns5:Declaration>
+    <ns5:LandlordName>NAGESWARARAO GUMMADI</ns5:LandlordName>
+    <ns5:StyledName>PURNA CHANDRA SEKHAR GUMMADI</ns5:StyledName>
+    <ns5:I_We>1</ns5:I_We>
+    <ns5:VerificationDate>2025-10-24</ns5:VerificationDate>
+    <ns5:VerDesignation>SR MANAGER FINANCE</ns5:VerDesignation>
+    <ns5:VerificationPlace>BHUBANESWAR</ns5:VerificationPlace>
+  </ns5:Declaration>
+</ns5:FORM15CA>
